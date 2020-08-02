@@ -1,13 +1,8 @@
-# FQA
-
-## When will there be a release?
-
-I don't know.
-
 ## Is numnim efficient?
 
 I try to use BLAS/LAPACK as much as I can. I'm mostly using openBLAS, which can be found here "https://github.com/xianyi/OpenBLAS/wiki/Installation-Guide". You may choose to use MKL/CBLAS/CuBLAS, whichever is more suitable for your CPU. github page for nimblas and nimlapack, has some descriptions about the compiling options.
 For example, when assigning a sub matrix block (or sub-ndarray block). I search for the equal length memory blocks, and use BLAS copy routine to assign values. Also, when doing matrix decompositions, such as SVD, QR, CHOLOSKY, INV, I use LAPACK apis.
+I haven't look input MKL/Cuda yet, and may support it in the future.
 
 ## Broadcasting?
 
